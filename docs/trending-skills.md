@@ -1,6 +1,6 @@
 # 每日热门 Skills
 
-> 更新时间：2026/12/14 19:38
+> 更新时间：2026/12/16 01:41
 
 本页面每日自动更新，展示最新的热门 Skills。
 
@@ -8,8 +8,8 @@
 
 | 排名 | Skill 名称 | 描述 | Stars | 链接 |
 |------|-----------|------|-------|------|
-| 1 | public-apis | A collective list of free APIs | 504755 | [链接](https://github.com/public-apis/public-apis) |
-| 2 | openclaw | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞  | 396142 | [链接](https://github.com/openclaw/openclaw) |
-| 3 | skills | Skills for Real Engineers. Straight from my .agents directory. | 346771 | [链接](https://github.com/mattpocock/skills) |
-| 4 | awesome-selfhosted | A list of Free Software network services and web applications which can be hosted on your own servers | 346105 | [链接](https://github.com/awesome-selfhosted/awesome-selfhosted) |
-| 5 | superpowers | An agentic skills framework & software development methodology that works. | 337582 | [链接](https://github.com/obra/superpowers) |
+| 1 | public-apis | A collective list of free APIs | 504980 | [链接](https://github.com/public-apis/public-apis) |
+| 2 | openclaw | The AI that really does things. Any OS. Any Platform. The lobster way. 🦞  | 396241 | [链接](https://github.com/openclaw/openclaw) |
+| 3 | skills | Skills for Real Engineers. Straight from my .agents directory. | 348022 | [链接](https://github.com/mattpocock/skills) |
+| 4 | awesome-selfhosted | A list of Free Software network services and web applications which can be hosted on your own servers | 346492 | [链接](https://github.com/awesome-selfhosted/awesome-selfhosted) |
+| 5 | superpowers | An agentic skills framework & software development methodology that works. | 338342 | [链接](https://github.com/obra/superpowers) |
